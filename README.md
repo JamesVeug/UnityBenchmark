@@ -5,15 +5,22 @@ A Unity project made to benchmark various parts of Unity to see how they perform
 
 **Links**
 - [Unity forum discussion](https://discussions.unity.com/t/coreclr-benchmarks/1731460)
-- [Source code](https://github.com/JamesVeug/UnityBenchmark)
+- [Unity project on Github](https://github.com/JamesVeug/UnityBenchmark)
 
 
-## Unity Versions
+## Current Benchmarks
+- [Loops (for vs foreach vs LinQ vs ZLinQ)](https://docs.google.com/spreadsheets/d/15QLOxsxJDlanQmaKZlu6uIqwhCrhbzRAee_n0WnDPDY/edit?usp=sharing)
+- [GetComponent](https://docs.google.com/spreadsheets/d/1l0uR8oKgY7ItM3PRn8ryzxdRWZkrq5JzzHl2u0n5oqs/edit?usp=sharing)
+- [GetTransform](https://docs.google.com/spreadsheets/d/1FyPaowpAp5YVHaeVYf7yTlie4917d2CiO1VvN4Q7bnY/edit?usp=sharing)
+- [TransformMatrix](https://docs.google.com/spreadsheets/d/1gU3wMTpFMknTPcKKriNIOW-yjVSyh6wWOIaLAX-XSSw/edit?usp=sharing)
+- [Reflection vs Direct reference](https://docs.google.com/spreadsheets/d/1vrqH1laWIPzX83oOCNihRIhccMcO6Jwie5JegP9QDVw/edit?usp=sharing)
+
+## Supported Unity Versions
 - 6000.7.0a2  (Mono, IL2CPP, CoreCLR)
 - 6000.3.10f1  (Mono, IL2CPP)
 - 2022.3.62f3  (Mono, IL2CPP)
 
-## Platforms
+## Supported Platforms
 - Windows (Mono, IL2CPP, CoreCLR)
 - Android (IL2CPP)
 
@@ -22,7 +29,7 @@ A Unity project made to benchmark various parts of Unity to see how they perform
 ## Project
 - Clone repository [Github](https://github.com/JamesVeug/UnityBenchmark)
 - Install all Unity versions you will test with (Project uses `6000.7.0a2`)
-  - See above for supported untiy versions
+  - See above for supported Unity versions
 - Install modules for each Unity version you will test
   - IL2CPP, CoreCLR, Android
 
