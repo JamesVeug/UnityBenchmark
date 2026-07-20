@@ -1,0 +1,1 @@
+powershell -ExecutionPolicy Bypass -File .\run_benchmark_matrix.ps1
